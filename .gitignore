@@ -1,0 +1,17 @@
+# Node modules
+frontend/node_modules/
+backend/node_modules/
+
+# Logs
+*.log
+
+# Build outputs
+frontend/dist/
+frontend/build/
+
+# Environment files
+*.env
+
+# Mac / Windows system files
+.DS_Store
+Thumbs.db
